@@ -1,0 +1,24 @@
+{
+  "process_id": "correccion-auditorias",
+  "phases": [
+    "Análisis de auditorías",
+    "Documentación de objetivos y rama",
+    "Especificación",
+    "Clarificación",
+    "Planificación",
+    "Implementación (doc)",
+    "Ejecución",
+    "Validar",
+    "Finalizar"
+  ],
+  "related_actions": [
+    "spec",
+    "clarify",
+    "planning",
+    "implementation",
+    "execution",
+    "validate",
+    "finalize-process"
+  ],
+  "contract_ref": "paths.processPath/process-contract.json"
+}
