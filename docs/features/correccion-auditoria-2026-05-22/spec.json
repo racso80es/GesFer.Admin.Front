@@ -1,0 +1,6 @@
+{
+  "process_id": "correccion-auditoria-2026-05-22",
+  "phases": ["registro"],
+  "related_actions": ["auditoria"],
+  "contract_ref": "correccion-auditorias"
+}
