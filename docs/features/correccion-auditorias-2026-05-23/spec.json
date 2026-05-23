@@ -1,0 +1,42 @@
+{
+  "process_id": "correccion-auditorias",
+  "phases": [
+    {
+      "id": "0",
+      "name": "Análisis de auditorías",
+      "description": "Se analizaron las cadenas de conexión a base de datos y se encontró un hallazgo crítico."
+    },
+    {
+      "id": "1",
+      "name": "Documentación de objetivos y rama",
+      "description": "Se creó el archivo objectives.md con la información del hallazgo."
+    },
+    {
+      "id": "2",
+      "name": "Especificación",
+      "description": "Se creó el archivo spec.md detallando el proceso de corrección."
+    },
+    {
+      "id": "6",
+      "name": "Ejecución",
+      "description": "Se aplicó el parche para remover AllowLoadLocalInfile=True en los archivos de configuración."
+    },
+    {
+      "id": "7",
+      "name": "Validar",
+      "description": "Se validó la integridad con los tests y el proceso de construcción."
+    },
+    {
+      "id": "8",
+      "name": "Finalizar",
+      "description": "Se finaliza el proceso con el log y la creación del PR."
+    }
+  ],
+  "related_actions": [
+    "spec",
+    "execution",
+    "validate",
+    "finalize-process"
+  ],
+  "contract_ref": "paths.processPath/process-contract.json"
+}
