@@ -40,7 +40,7 @@ export const testConfig: AppConfig = {
 
 if (testConfig.database.server && testConfig.database.database && !testConfig.database.connectionString) {
   testConfig.database.connectionString =
-    `Server=${testConfig.database.server};Port=${testConfig.database.port};Database=${testConfig.database.database};User=${testConfig.database.user};Password=${testConfig.database.password};CharSet=utf8mb4;AllowUserVariables=True;AllowLoadLocalInfile=True;`;
+    `Server=${testConfig.database.server};Port=${testConfig.database.port};Database=${testConfig.database.database};User=${testConfig.database.user};Password=${testConfig.database.password};CharSet=utf8mb4;AllowUserVariables=True;`;
 }
 
 export const TEST_API_URL = testConfig.api.url;
