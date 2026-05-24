@@ -1,0 +1,1 @@
+Planificación para el registro de auditoría.
