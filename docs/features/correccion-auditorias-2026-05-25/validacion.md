@@ -1,0 +1,2 @@
+# Validación
+Verificado sin hallazgos.
