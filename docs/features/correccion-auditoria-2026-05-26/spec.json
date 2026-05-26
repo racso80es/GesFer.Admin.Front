@@ -1,0 +1,6 @@
+{
+  "process_id": "correccion-auditorias",
+  "phases": ["análisis", "ejecución", "validación"],
+  "related_actions": ["security-fix"],
+  "contract_ref": "audit"
+}
