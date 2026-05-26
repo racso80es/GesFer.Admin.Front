@@ -1,0 +1,11 @@
+{
+  "date": "2026-05-26",
+  "agent": "Auditor",
+  "status": "completed",
+  "findings": [
+    {
+      "severity": "critical",
+      "description": "Exposición de credenciales por defecto en cliente (NEXT_PUBLIC_ADMIN_DEFAULT_PASSWORD)."
+    }
+  ]
+}
