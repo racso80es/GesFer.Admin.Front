@@ -1,0 +1,6 @@
+{
+  "process_id": "auditoria-2026-05-27",
+  "phases": ["audit", "fix", "validate"],
+  "related_actions": ["npm audit fix"],
+  "contract_ref": "correccion-auditorias"
+}
