@@ -1,0 +1,12 @@
+{
+  "process_id": "correccion-auditorias",
+  "phases": [
+    { "id": "0", "name": "Análisis de auditorías", "status": "done" },
+    { "id": "1", "name": "Documentación de objetivos", "status": "done" },
+    { "id": "6", "name": "Ejecución", "status": "done" },
+    { "id": "7", "name": "Validar", "status": "done" },
+    { "id": "8", "name": "Finalizar", "status": "done" }
+  ],
+  "related_actions": ["spec", "execution", "validate"],
+  "contract_ref": "paths.processPath/process-contract.json"
+}
