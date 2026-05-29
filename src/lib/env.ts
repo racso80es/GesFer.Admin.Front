@@ -95,20 +95,6 @@ export function getPublicApiUrl(): string | undefined {
   return getEnv("NEXT_PUBLIC_API_URL") ?? getEnv("ADMIN_API_URL");
 }
 
-/**
- * Usuario por defecto para formulario de login (desarrollo).
- */
-export function getDefaultAdminUsername(): string {
-  return getEnv("NEXT_PUBLIC_ADMIN_DEFAULT_USERNAME") ?? "";
-}
-
-/**
- * Contraseña por defecto para formulario de login (desarrollo).
- */
-export function getDefaultAdminPassword(): string {
-  return getEnv("NEXT_PUBLIC_ADMIN_DEFAULT_PASSWORD") ?? "";
-}
-
 export const env = {
   getAdminApiUrl,
   getAdminApiUrlOrUndefined,
@@ -116,8 +102,6 @@ export const env = {
   getNextAuthUrl,
   getClientUrl,
   getPublicApiUrl,
-  getDefaultAdminUsername,
-  getDefaultAdminPassword,
   getEnv,
   requireEnv,
 };

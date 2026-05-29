@@ -124,3 +124,8 @@ Registro de evolución del proyecto GesFer.Admin.Front.
 [2026-05-06] [feat/kaizen-auditoria-2026-05-03] [Registro formal de auditoría 2026-05-03 sin hallazgos] [DONE]
 - 2026-05-05: Fixed npm audit vulnerabilities by overriding glob to ^11.0.0 and postcss to 8.5.14 in package.json.
 [2026-05-06] [feat/correccion-auditorias-2026-05-06] [Registro formal de auditoría 2026-05-06 sin hallazgos] [DONE]
+## [2026-05-29] [feat/correccion-auditorias-2026-05-29] Corrección Auditoría y Política de Seguridad de Credenciales
+
+**Estado:** Completado.
+**Resumen:** Se ejecutó la auditoría estructural y se corrigió una violación crítica de la política de seguridad: se eliminó el autocompletado de credenciales con prefijos NEXT_PUBLIC_ del frontend y las utilidades asociadas.
+**Documentación:** [docs/features/correccion-auditoria-2026-05-29/](../features/correccion-auditoria-2026-05-29/)

@@ -1,0 +1,11 @@
+{
+  "process_id": "correccion-auditorias",
+  "name": "Registro formal auditoria 2026-05-29",
+  "description": "Formalización de una auditoria y resolución de exposición de credenciales.",
+  "contract_ref": "SddIA/process/process-contract.json",
+  "persist_ref": "docs/features/correccion-auditoria-2026-05-29",
+  "phases": [
+    { "id": "0", "name": "Análisis", "description": "Detección de vulnerabilidad en uso de prefijos NEXT_PUBLIC_ para credenciales." },
+    { "id": "1", "name": "Documentación y Validación", "description": "Creación de reportes, ramas, resolución de hallazgos y validación por build." }
+  ]
+}
