@@ -6,8 +6,6 @@ import {
   getNextAuthUrl,
   getClientUrl,
   getPublicApiUrl,
-  getDefaultAdminUsername,
-  getDefaultAdminPassword,
   env as envObj
 } from './env';
 
@@ -30,8 +28,6 @@ describe('env utilities', () => {
     delete process.env.CLIENT_URL;
     delete process.env.NEXT_PUBLIC_CLIENT_URL;
     delete process.env.NEXT_PUBLIC_API_URL;
-    delete process.env.NEXT_PUBLIC_ADMIN_DEFAULT_USERNAME;
-    delete process.env.NEXT_PUBLIC_ADMIN_DEFAULT_PASSWORD;
   });
 
   afterEach(() => {
@@ -190,28 +186,6 @@ describe('env utilities', () => {
 
     it('returns undefined if neither is defined', () => {
       expect(getPublicApiUrl()).toBeUndefined();
-    });
-  });
-
-  describe('getDefaultAdminUsername', () => {
-    it('returns NEXT_PUBLIC_ADMIN_DEFAULT_USERNAME if defined', () => {
-      process.env.NEXT_PUBLIC_ADMIN_DEFAULT_USERNAME = 'admin';
-      expect(getDefaultAdminUsername()).toBe('admin');
-    });
-
-    it('returns empty string if not defined', () => {
-      expect(getDefaultAdminUsername()).toBe('');
-    });
-  });
-
-  describe('getDefaultAdminPassword', () => {
-    it('returns NEXT_PUBLIC_ADMIN_DEFAULT_PASSWORD if defined', () => {
-      process.env.NEXT_PUBLIC_ADMIN_DEFAULT_PASSWORD = 'password';
-      expect(getDefaultAdminPassword()).toBe('password');
-    });
-
-    it('returns empty string if not defined', () => {
-      expect(getDefaultAdminPassword()).toBe('');
     });
   });
 });
