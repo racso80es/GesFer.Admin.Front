@@ -1,0 +1,6 @@
+{
+  "process_id": "correccion-auditorias",
+  "phases": [],
+  "related_actions": ["validate"],
+  "contract_ref": "docs/features/correccion-auditoria-2026-05-31"
+}
