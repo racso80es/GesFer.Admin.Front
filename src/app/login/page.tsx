@@ -2,7 +2,6 @@
 import { sanitizeLogMessage } from "@/lib/utils/logger";
 
 import { useState } from "react";
-import { getDefaultAdminUsername, getDefaultAdminPassword } from "@/lib/env";
 import { useRouter } from "next/navigation";
 import { signIn } from "next-auth/react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/v2/card";
@@ -16,15 +15,7 @@ export default function AdminLoginPage() {
   const router = useRouter();
 
   // Contexto ADMIN: Autocompletado para login administrativo en desarrollo
-  const [formData, setFormData] = useState<{ username: string; password: string }>(() => {
-    if (process.env.NODE_ENV === "development") {
-      return {
-        username: getDefaultAdminUsername(),
-        password: getDefaultAdminPassword(),
-      };
-    }
-    return { username: "", password: "" };
-  });
+  const [formData, setFormData] = useState<{ username: string; password: string }>({ username: "", password: "" });
 
   const [error, setError] = useState<string | null>(null);
   const [isLoading, setIsLoading] = useState(false);
