@@ -1,0 +1,8 @@
+{
+  "date": "2026-06-02",
+  "agent": "Guardián de la Infraestructura",
+  "status": "completed",
+  "findings": [
+    "Credenciales predeterminadas en env.ts y app/login/page.tsx expuestas vía NEXT_PUBLIC_"
+  ]
+}
