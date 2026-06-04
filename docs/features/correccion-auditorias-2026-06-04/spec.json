@@ -1,0 +1,5 @@
+{
+  "process_id": "correccion-auditorias-2026-06-04",
+  "phases": ["analisis", "ejecucion", "validacion"],
+  "related_actions": ["replace_empresa_term"]
+}
