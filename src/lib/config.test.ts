@@ -24,7 +24,7 @@ export const testConfig: AppConfig = {
     user: process.env.DB_USER || 'scrapuser',
     password: process.env.DB_PASSWORD || 'scrappassword',
     connectionString: process.env.DB_CONNECTION_STRING ||
-      `Server=${process.env.DB_SERVER || '127.0.0.1'};Port=${process.env.DB_PORT || '3306'};Database=${process.env.DB_DATABASE || 'ScrapDb'};User=${process.env.DB_USER || 'scrapuser'};Password=${process.env.DB_PASSWORD || 'scrappassword'};CharSet=utf8mb4;AllowUserVariables=True;AllowLoadLocalInfile=True;`,
+      `Server=${process.env.DB_SERVER || '127.0.0.1'};Port=${process.env.DB_PORT || '3306'};Database=${process.env.DB_DATABASE || 'ScrapDb'};User=${process.env.DB_USER || 'scrapuser'};Password=${process.env.DB_PASSWORD || 'scrappassword'};CharSet=utf8mb4;AllowUserVariables=True;`,
   },
   cache: {
     server: process.env.CACHE_SERVER || '127.0.0.1',
@@ -38,6 +38,6 @@ export const TEST_API_URL = testConfig.api.url;
 export const TEST_CLIENT_URL = testConfig.client.url;
 export const TEST_DATABASE_CONFIG = testConfig.database;
 export const TEST_DATABASE_CONNECTION_STRING = testConfig.database.connectionString ||
-  `Server=${testConfig.database.server};Port=${testConfig.database.port};Database=${testConfig.database.database};User=${testConfig.database.user};Password=${testConfig.database.password};CharSet=utf8mb4;AllowUserVariables=True;AllowLoadLocalInfile=True;`;
+  `Server=${testConfig.database.server};Port=${testConfig.database.port};Database=${testConfig.database.database};User=${testConfig.database.user};Password=${testConfig.database.password};CharSet=utf8mb4;AllowUserVariables=True;`;
 export const TEST_CACHE_CONFIG = testConfig.cache;
 export const TEST_CACHE_URL = `${testConfig.cache.server}:${testConfig.cache.port}`;

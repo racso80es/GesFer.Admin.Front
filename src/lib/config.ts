@@ -163,7 +163,7 @@ function getDefaultConfig(env: Environment): AppConfig {
   const db = configs[env].database;
   if (db.server && db.database && db.user) {
     db.connectionString =
-      `Server=${db.server};Port=${db.port};Database=${db.database};User=${db.user};Password=${db.password};CharSet=utf8mb4;AllowUserVariables=True;AllowLoadLocalInfile=True;`;
+      `Server=${db.server};Port=${db.port};Database=${db.database};User=${db.user};Password=${db.password};CharSet=utf8mb4;AllowUserVariables=True;`;
   }
 
   return configs[env];
@@ -203,7 +203,7 @@ export const DATABASE_CONFIG = appConfig.database;
 export const DATABASE_CONNECTION_STRING =
   appConfig.database.connectionString ??
   (appConfig.database.server && appConfig.database.database
-    ? `Server=${appConfig.database.server};Port=${appConfig.database.port};Database=${appConfig.database.database};User=${appConfig.database.user};Password=${appConfig.database.password};CharSet=utf8mb4;AllowUserVariables=True;AllowLoadLocalInfile=True;`
+    ? `Server=${appConfig.database.server};Port=${appConfig.database.port};Database=${appConfig.database.database};User=${appConfig.database.user};Password=${appConfig.database.password};CharSet=utf8mb4;AllowUserVariables=True;`
     : "");
 
 /**

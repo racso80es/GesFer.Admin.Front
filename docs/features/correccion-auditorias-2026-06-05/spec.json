@@ -1,0 +1,6 @@
+{
+  "process_id": "correccion-auditorias",
+  "phases": [],
+  "related_actions": ["spec"],
+  "contract_ref": "paths.processPath/process-contract.json"
+}
