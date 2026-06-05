@@ -1,0 +1,6 @@
+{
+  "process_id": "correccion-auditorias",
+  "phases": ["registro"],
+  "related_actions": ["validar-estado"],
+  "contract_ref": "spec.md"
+}
