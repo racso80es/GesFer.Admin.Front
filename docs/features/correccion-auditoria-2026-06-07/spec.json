@@ -1,0 +1,6 @@
+{
+  "process_id": "correccion-auditoria-2026-06-07",
+  "phases": ["Analisis", "Correccion", "Validacion"],
+  "related_actions": ["Eliminar terminologia prohibida"],
+  "contract_ref": "Nomenclatura"
+}
