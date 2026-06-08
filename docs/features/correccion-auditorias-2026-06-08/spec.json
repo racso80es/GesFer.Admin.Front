@@ -1,0 +1,6 @@
+{
+  "process_id": "correccion-auditorias",
+  "phases": ["Análisis", "Ejecución", "Validación"],
+  "related_actions": ["fix"],
+  "contract_ref": "docs/audits/AUDITORIA_2026_06_08.md"
+}
