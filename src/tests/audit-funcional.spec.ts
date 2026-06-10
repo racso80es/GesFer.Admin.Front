@@ -38,7 +38,7 @@ test.describe('Auditoría funcional — reemplazando a usuario', () => {
     await expect(page).toHaveURL(/\/dashboard/, { timeout: 10000 });
 
     await expect(page.getByRole('heading', { name: /Dashboard Administrativo/i })).toBeVisible({ timeout: 10000 });
-    await expect(page.getByText(/Total Companies|Total Usuarios|Empresas/i).first()).toBeVisible({ timeout: 5000 });
+    await expect(page.getByText(/Total Companies|Total Usuarios|Organizaciones/i).first()).toBeVisible({ timeout: 5000 });
     await expect(page.getByText(/Organizaciones|Companies/i).first()).toBeVisible({ timeout: 5000 });
   });
 
