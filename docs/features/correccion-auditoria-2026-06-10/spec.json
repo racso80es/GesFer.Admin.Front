@@ -1,0 +1,27 @@
+{
+  "process_id": "correccion-auditorias",
+  "name": "Corrección según Auditoría 2026-06-10",
+  "phases": [
+    {
+      "id": "1",
+      "name": "Documentación de objetivos y rama",
+      "status": "done"
+    },
+    {
+      "id": "2",
+      "name": "Especificación",
+      "status": "done"
+    },
+    {
+      "id": "6",
+      "name": "Ejecución",
+      "status": "in_progress"
+    },
+    {
+      "id": "7",
+      "name": "Validar",
+      "status": "pending"
+    }
+  ],
+  "related_actions": ["spec", "execution", "validate"]
+}
