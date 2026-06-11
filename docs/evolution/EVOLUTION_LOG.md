@@ -124,3 +124,9 @@ Registro de evolución del proyecto GesFer.Admin.Front.
 [2026-05-06] [feat/kaizen-auditoria-2026-05-03] [Registro formal de auditoría 2026-05-03 sin hallazgos] [DONE]
 - 2026-05-05: Fixed npm audit vulnerabilities by overriding glob to ^11.0.0 and postcss to 8.5.14 in package.json.
 [2026-05-06] [feat/correccion-auditorias-2026-05-06] [Registro formal de auditoría 2026-05-06 sin hallazgos] [DONE]
+
+## [2026-06-11] [fix/correccion-auditoria-2026-06-11] Corrección de terminología prohibida
+
+**Estado:** Completado
+**Resumen:** Se eliminó la palabra prohibida "Empresas" de src/tests/audit-funcional.spec.ts, reemplazándola por "Organizaciones", resolviendo la falla crítica detectada en la auditoría diaria.
+**Documentación:** docs/features/correccion-auditoria-2026-06-11/
