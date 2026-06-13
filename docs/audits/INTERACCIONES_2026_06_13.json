@@ -1,0 +1,11 @@
+{
+  "date": "2026-06-13",
+  "agent": "Guardián de la Infraestructura",
+  "status": "FALLA CRÍTICA",
+  "findings": [
+    {
+      "type": "🔴 CRÍTICO",
+      "description": "Uso de terminología prohibida ('empresa' y 'empresas') en src/tests/audit-funcional.spec.ts."
+    }
+  ]
+}
