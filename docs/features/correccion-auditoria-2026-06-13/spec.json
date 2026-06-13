@@ -1,0 +1,14 @@
+{
+  "process_id": "correccion-auditoria-2026-06-13",
+  "phases": [
+    { "id": "0", "name": "Análisis de auditorías" },
+    { "id": "1", "name": "Documentación de objetivos y rama" },
+    { "id": "2", "name": "Especificación" },
+    { "id": "3", "name": "Clarificación" },
+    { "id": "4", "name": "Planificación" },
+    { "id": "5", "name": "Implementación (doc)" },
+    { "id": "6", "name": "Ejecución" },
+    { "id": "7", "name": "Validar" },
+    { "id": "8", "name": "Finalizar" }
+  ]
+}
