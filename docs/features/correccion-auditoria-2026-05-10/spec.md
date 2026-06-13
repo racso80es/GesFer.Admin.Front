@@ -1,7 +1,11 @@
 ---
-title: Corrección Auditoria 2026-05-10
+title: Especificación de auditoría
 type: feature
-status: completed
+status: done
+process_id: correccion-auditorias
+phases:
+  - id: 1
+    name: Registro
 ---
 
 # Spec: Registro formal auditoria 2026-05-10
