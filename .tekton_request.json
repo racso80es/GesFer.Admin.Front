@@ -1,0 +1,12 @@
+{
+  "descripcionBreve": "Corrección de la auditoría diaria.",
+  "tipoOperacion": "fix",
+  "autor": "Guardián de la Infraestructura",
+  "cambiosRealizados": [
+    {
+      "archivo": "src/tests/audit-funcional.spec.ts",
+      "descripcion": "Reemplazo de palabra prohibida Empresas por Organizaciones",
+      "tipo": "modificacion"
+    }
+  ]
+}
