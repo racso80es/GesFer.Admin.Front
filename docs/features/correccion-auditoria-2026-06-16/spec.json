@@ -1,0 +1,6 @@
+{
+  "process_id": "correccion-auditoria-2026-06-16",
+  "phases": ["analysis", "situation", "todo", "action"],
+  "related_actions": ["fix_terminology", "run_tests"],
+  "contract_ref": "audit_protocol"
+}

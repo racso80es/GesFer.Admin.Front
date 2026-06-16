@@ -1,0 +1,12 @@
+{
+  "descripcionBreve": "Fix empresa terminology in E2E tests",
+  "tipoOperacion": "fix",
+  "autor": "Guardián de la Infraestructura",
+  "cambiosRealizados": [
+    {
+      "archivo": "src/tests/audit-funcional.spec.ts",
+      "descripcion": "Replace Empresas with Organizaciones",
+      "tipo": "modificacion"
+    }
+  ]
+}
