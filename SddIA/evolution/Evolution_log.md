@@ -15,3 +15,4 @@
 | c1a42140-bb2e-4efb-ae27-0a3fd3c1b9c9 | 2026-05-01T14:22:09.897638700+00:00 | Skill git-close-cycle y enlace finalize-process; Cúmulo, índice y normas |
 | c2a57a63-a7f3-4e2d-b7fc-787f49f27d71 | 2026-05-07T11:20:07.447096412+00:00 | Corrección de Auditoría y Dependencias |
 | ed627d4e-6f5d-4fb2-8702-7961a3da77cf | 2026-05-07T11:34:19.213715303+00:00 | Corrección de Auditoría y Dependencias |
+| c0e697ca-b9d4-4ef8-a5b0-1f8a891bbeb9 | 2026-06-16T23:39:08.001417320+00:00 | Fix empresa terminology in E2E tests |
