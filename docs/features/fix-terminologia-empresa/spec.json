@@ -1,0 +1,10 @@
+{
+  "process_id": "fix-terminologia-empresa",
+  "phases": [
+    "crear documentacion",
+    "reemplazar terminologia",
+    "verificar auditoria"
+  ],
+  "related_actions": ["fix audit"],
+  "contract_ref": "audit"
+}
